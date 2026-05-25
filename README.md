@@ -1,3 +1,2 @@
 # PNCParcialdos
-Parcial N capas
-Míriam Rocío Doñas López
+Míriam Rocío Doñas López 00022423 sección 01
